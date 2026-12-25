@@ -11,6 +11,6 @@ Página: https://cesarchavezp29.github.io/economistas-peruanos/
 | `datos/doctorados_por_pais.csv` | Totales por universidad de pregrado y país del doctorado |
 | `datos/doctorados_por_periodo.csv` | Totales por universidad de pregrado y periodo en que terminó |
 
-No se incluyen nombres de personas. La base no está completa: si falta un artículo o quieres que se retire uno, abre un aviso en *Issues*.
+No se incluyen nombres de personas. La base no está completa: si falta un artículo o quieres que se retire uno, envía un DM en X a [@CesarChavezP29](https://x.com/CesarChavezP29).
 
 Autor: Carlos Chavez. Datos hasta diciembre de 2026.
