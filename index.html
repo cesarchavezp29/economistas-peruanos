@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economistas peruanos: doctorados y publicaciones</title>
+<meta name="description" content="Doctorados en el extranjero y artículos de economistas peruanos en 35 revistas internacionales. Base de datos abierta.">
+<meta property="og:title" content="Economistas peruanos: doctorados y publicaciones"><meta property="og:description" content="405 doctorados en el extranjero y 271 artículos en 35 revistas internacionales. Base de datos abierta."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230A7E9E'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
+<style>
+:root{--bg:#FBF7EC;--card:#FFFDF7;--ink:#2A2622;--mut:#6B625A;--line:#E4DCCB;--a:#B4502F;--b:#0A7E9E;--n:#A89C8F}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:36px 20px 60px}h1,h2{font-family:Georgia,serif;line-height:1.2;margin:0}h1{font-size:clamp(28px,4.6vw,42px)}h2{font-size:26px}
+p{margin:10px 0;max-width:72ch}.mut{color:var(--mut)}a{color:#086782}section{margin-top:44px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;margin-top:16px}
+.f{display:flex;flex-wrap:wrap;gap:14px;align-items:end}.f label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--mut)}.f .g{flex:1 1 240px}
+select,input,button{font:inherit;color:var(--ink);background:#fff;border:1px solid #CFC6B4;border-radius:7px;padding:8px 10px;min-height:42px;width:100%}button{width:auto;cursor:pointer}button:hover{border-color:var(--b)}
+:focus-visible{outline:3px solid #7CC3D6;outline-offset:1px}
+.h{display:grid;grid-template-columns:190px 1fr;gap:9px 14px;align-items:center;margin-top:18px}.h>span{text-align:right}.t{display:flex;align-items:center;gap:9px}.t i{display:block;height:24px;border-radius:0 4px 4px 0;min-width:2px}
+.y{display:flex;align-items:flex-end;gap:3px;height:210px;margin-top:22px;border-bottom:1px solid #BDB3A2}.y button{all:unset;flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px;cursor:pointer;min-width:0}.y button:focus-visible{outline:3px solid #7CC3D6}.y i{display:block;border-radius:3px 3px 0 0;background:var(--b)}.y .top{background:var(--a);border-radius:0;margin-top:2px}.y .off i{opacity:.3}
+.x{display:flex;gap:3px;font-size:12px;color:var(--mut)}.x span{flex:1;text-align:center;min-width:0}
+.k{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;margin-top:14px}.k b{display:inline-block;width:13px;height:13px;margin-right:7px;border-radius:2px;vertical-align:-1px}
+table{width:100%;border-collapse:collapse;margin-top:14px}th{text-align:left;font-size:14px;color:var(--mut);border-bottom:2px solid var(--line);padding:8px}td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}td:nth-child(2){color:var(--mut);width:32%}td:last-child,th:last-child{width:64px;text-align:right}
+.d{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.d a{border:1px solid var(--b);border-radius:7px;padding:9px 14px;text-decoration:none;background:#fff}.d a.p{background:#086782;color:#fff}
+details{border-bottom:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}
+td{overflow-wrap:break-word}th.r{width:32%}
+@media(max-width:640px){table{table-layout:fixed}td:last-child,th:last-child{width:52px}.h{grid-template-columns:104px 1fr;font-size:14px}.x span:nth-child(n){font-size:0}.x span:nth-child(5n+1){font-size:12px;white-space:nowrap;overflow:visible}.y button{font-size:0}td:nth-child(2){width:34%}.card{padding:14px}}
+</style></head><body><div class="w">
+<header><h1>Economistas peruanos: doctorados y publicaciones</h1>
+<p>Esta base reúne 405 economistas peruanos con doctorado en el extranjero, terminado o en curso, y 271 artículos publicados entre 2000 y 2026 en 35 revistas internacionales de economía.</p>
+<p class="mut">Carlos Chavez. Datos hasta diciembre de 2026.</p></header>
+<section><h2>Doctorados en el extranjero</h2><p class="mut">Número de economistas por universidad de pregrado.</p>
+<div class="card"><div class="f"><label class="g">País del doctorado<select id="pa"></select></label><label class="g">Periodo en que terminó<select id="pe"></select></label></div><p id="dt" aria-live="polite"></p><div class="h" id="dh"></div></div></section>
+<section><h2>Artículos en revistas internacionales</h2><p class="mut">Artículos con al menos un autor que hizo el pregrado en el Perú. Toca un año del gráfico para ver solo ese año.</p>
+<div class="card"><div class="f"><label class="g">Buscar en el título<input id="q" type="search" placeholder="Por ejemplo: education"></label><label class="g">Grupo de revistas<select id="gr"></select></label><label class="g">Revista<select id="re"></select></label><button id="cl">Limpiar</button></div>
+<div class="k"><span><b style="background:var(--b)"></b>Otras revistas de la lista</span><span><b style="background:var(--a)"></b>Top 5</span></div><div class="y" id="yb"></div><div class="x" id="yx"></div>
+<p id="n" aria-live="polite" style="font-weight:600;margin-top:20px"></p><table><thead><tr><th>Título</th><th class="r">Revista</th><th>Año</th></tr></thead><tbody id="tb"></tbody></table><p><button id="mo">Ver todos</button></p></div></section>
+<section><h2>Descargar la base</h2><div class="d"><a class="p" href="datos/economistas_peruanos.xlsx" download>Excel completo</a><a href="datos/articulos.csv" download>Artículos (CSV)</a><a href="datos/doctorados_por_pais.csv" download>Doctorados por país (CSV)</a><a href="datos/doctorados_por_periodo.csv" download>Doctorados por periodo (CSV)</a></div></section>
+<section><h2>¿Falta algún artículo tuyo?</h2><p>Probablemente haya artículos que no pude capturar. Envíame el título y el enlace para agregarlo. También puedes pedir que retire uno.</p><div class="d"><a class="p" href="https://github.com/cesarchavezp29/economistas-peruanos/issues/new?title=Falta%20un%20art%C3%ADculo&body=T%C3%ADtulo%3A%0AEnlace%3A">Avisar en GitHub</a><a href="https://cesarchavezp29.github.io/">Mi página personal</a></div></section>
+<section><h2>Cómo se hizo</h2>
+<details><summary>¿De dónde salen los datos?</summary><p>De páginas de universidades, CVs, registros públicos de investigadores, repositorios de tesis y los índices de las revistas en Crossref.</p></details>
+<details><summary>¿Quién cuenta como economista peruano?</summary><p>Quien hizo el pregrado en el Perú, o lo hizo fuera y una fuente pública indica que es peruano. El doctorado es en economía, o en economía y empresa. La lista de artículos cuenta solo a autores que hicieron el pregrado en el Perú.</p></details>
+<details><summary>¿Qué revistas se revisaron?</summary><p id="rl"></p><p>Top 5 son American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics y Review of Economic Studies. No se cuentan reseñas de libros ni correcciones de erratas.</p></details>
+<details><summary>¿Está completa?</summary><p>No. Es más fácil encontrar a quien tiene página personal y a quien terminó hace poco, y por eso las diferencias entre universidades y entre décadas deben leerse con cuidado.</p></details>
+<details><summary>¿Por qué no aparecen los nombres?</summary><p>Los doctorados se publican solo como totales. De los artículos se muestra el título, la revista, el año y el enlace, que ya son públicos.</p></details></section>
+</div><script src="datos.js"></script><script>
+const $=i=>document.getElementById(i),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},opt=(s,l)=>l.forEach(([v,t])=>{const o=el('option',t);o.value=v;s.append(o)});
+const A=DATOS.articulos,P=DATOS.pais,E=DATOS.periodo;
+opt($('pa'),[['','Todos'],...P.cols.map(c=>[c,c])]);opt($('pe'),[['','Todos'],...E.cols.map(c=>[c,c])]);
+function doc(){const p=$('pa').value,e=$('pe').value,T=e?E:P,k=e?E.cols.indexOf(e):p?P.cols.indexOf(p):-1;
+ const R=T.rows.map(r=>[r[0],k<0?r.slice(1).reduce((a,b)=>a+b):r[k+1]]),t=R.reduce((a,r)=>a+r[1],0),m=Math.max(...R.map(r=>r[1])),two=R[0][1]+R[1][1];
+ $('dt').textContent=`${t} economistas. ${two} hicieron el pregrado en la PUCP o en la Pacífico (${Math.round(100*two/t)}%).`;
+ $('dh').replaceChildren(...R.flatMap(([n,v],i)=>{const b=el('div',null,'t'),x=el('i');x.style.width=`calc(${82*v/m}%)`;x.style.background=i<2?'var(--a)':i<7?'var(--b)':'var(--n)';b.append(x,el('strong',v));return[el('span',n),b]}))}
+$('pa').onchange=()=>{$('pe').value='';doc()};$('pe').onchange=()=>{$('pa').value='';doc()};
+opt($('gr'),[['','Todos'],...['Top 5','AEJ y AER: Insights','AER Papers & Proceedings','Otras revistas'].map(x=>[x,x])]);
+const js=()=>{const g=$('gr').value,v=$('re').value,l=[...new Set(A.filter(a=>!g||a[2]==g).map(a=>a[1]))].sort();$('re').replaceChildren();opt($('re'),[['','Todas'],...l.map(x=>[x,x])]);if(l.includes(v))$('re').value=v};
+let yr=0,all=false;const no=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function art(){const q=no($('q').value.trim()),g=$('gr').value,r=$('re').value,F=A.filter(a=>(!q||no(a[0]).includes(q))&&(!g||a[2]==g)&&(!r||a[1]==r)),L=yr?F.filter(a=>a[3]==yr):F;
+ const Y=Array.from({length:27},(_,i)=>2000+i),C=Y.map(y=>{const z=F.filter(a=>a[3]==y),t=z.filter(a=>a[2]=='Top 5').length;return[y,z.length,t]}),m=Math.max(1,...C.map(c=>c[1]));
+ $('yb').replaceChildren(...C.map(([y,n,t])=>{const b=el('button',n||'',yr&&yr!=y?'off':'');b.title=`${y}: ${n} artículos, ${t} en Top 5`;b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',yr==y);
+  if(n>t){const i=el('i');i.style.height=180*(n-t)/m+'px';b.append(i)}if(t){const i=el('i',null,'top');i.style.height=180*t/m-2+'px';b.append(i)}b.onclick=()=>{yr=yr==y?0:y;all=false;art()};return b}));
+ $('yx').replaceChildren(...Y.map(y=>el('span',innerWidth<=640?y:"'"+String(y).slice(2))));
+ $('n').textContent=(L.length==1?'1 artículo':L.length+' artículos')+(yr?' en '+yr:'');
+ $('tb').replaceChildren(...(all?L:L.slice(0,20)).map(a=>{const t=el('tr'),d=el('td'),k=el('a',a[0]);k.href=a[4];k.target='_blank';k.rel='noopener';d.append(k);t.append(d,el('td',a[1]),el('td',a[3]));return t}));$('mo').hidden=all||L.length<=20;$('mo').textContent=`Ver los ${L.length}`}
+$('q').oninput=$('re').onchange=()=>{all=false;art()};$('gr').onchange=()=>{js();all=false;art()};$('mo').onclick=()=>{all=true;art()};$('cl').onclick=()=>{$('q').value=$('gr').value='';yr=0;all=false;js();$('re').value='';art()};
+$('rl').textContent=DATOS.revistas.join(', ')+'.';js();doc();art();
+</script></body></html>
